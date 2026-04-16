@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Ultracargo brand palette */
+  --color-ultra-primary: #0A1F62;
+  --color-ultra-secondary: #1D3EBF;
+  --color-ultra-highlight: #35C3A4;
+  --color-ultra-highlight-dark: #2AA88D;
+  --color-ultra-bg: #FFFFFF;
+  --color-ultra-text: #333333;
+  --color-ultra-text-light: #6B7280;
+  --color-ultra-light: #F0F4FF;
+  --color-ultra-border: #E5E7EB;
+
+  /* shadcn tokens mapped to Ultracargo */
+  --color-background: #FFFFFF;
+  --color-foreground: #333333;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #333333;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #333333;
+  --color-primary: #0A1F62;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #F0F4FF;
+  --color-secondary-foreground: #0A1F62;
+  --color-muted: #F3F4F6;
+  --color-muted-foreground: #6B7280;
+  --color-accent: #35C3A4;
+  --color-accent-foreground: #FFFFFF;
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+  --color-border: #E5E7EB;
+  --color-input: #E5E7EB;
+  --color-ring: #1D3EBF;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
